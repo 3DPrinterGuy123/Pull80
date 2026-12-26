@@ -1,0 +1,21 @@
+:root{--bg:#f6f7fb;--card:#fff;--ink:#1f2335;--mute:#6b7089;--line:#dfe1ec;--push:#5b4fe0;--pull:#a9adc0}
+@media(prefers-color-scheme:dark){:root{--bg:#14151d;--card:#1f212d;--ink:#eceef8;--mute:#9a9fb8;--line:#34374a;--push:#8b80ff;--pull:#5d6178}}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:760px;padding:20px;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,sans-serif}
+h1{margin:0;font-size:32px}h1 span{color:var(--push)}h2{font-size:18px;margin:0 0 10px}header p,.hint,small{color:var(--mute)}
+section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:16px}
+.hero{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+#ring{--p:0;width:150px;height:150px;border-radius:50%;background:conic-gradient(var(--push) calc(var(--p)*1%),var(--line) 0);display:grid;place-items:center}
+#ring>div{width:118px;height:118px;border-radius:50%;background:var(--card);display:flex;flex-direction:column;align-items:center;justify-content:center}
+#ring b{font-size:30px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0;align-items:center}
+input,select,button,.btn{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px}
+button,.btn{cursor:pointer}.primary{background:var(--push);border-color:var(--push);color:#fff}
+#what{flex:1;min-width:200px}#clock{font:700 36px ui-monospace,monospace;margin-right:12px}
+#goals input{width:100%;margin-bottom:8px}
+#chart{display:flex;gap:8px;height:180px;align-items:flex-end}
+.day{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;text-align:center;font-size:12px}
+.day i{display:block;background:var(--pull)}.day i.p{background:var(--push)}
+ul{list-style:none;padding:0;margin:0;max-height:320px;overflow:auto}
+li{display:flex;gap:10px;align-items:center;border-bottom:1px solid var(--line);padding:6px 0}
+li span{flex:1;overflow-wrap:anywhere}li em{font-style:normal;font-weight:700;color:var(--mute)}li em.push{color:var(--push)}

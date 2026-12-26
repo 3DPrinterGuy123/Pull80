@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Push 80</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header><h1>Push <span>80</span></h1><p>Get at least 80% of your working hours into push work.</p></header>
+<main>
+<section class="hero">
+  <div id="ring"><div><b id="pct">–</b><small>push this week</small></div></div>
+  <div><h2 id="verdict"></h2><p id="today"></p><p id="all"></p></div>
+</section>
+
+<section>
+  <h2>Focus timer</h2>
+  <div class="row">
+    <select id="type" aria-label="Type"><option value="push">Push: moves a goal forward</option><option value="pull">Pull: maintenance</option></select>
+    <select id="goal" aria-label="Goal"></select>
+    <input id="what" placeholder="What are you working on?">
+  </div>
+  <div class="row"><output id="clock">0:00:00</output><button id="start" class="primary">Start</button><button id="cancel" hidden>Discard</button></div>
+  <details><summary>Add time by hand</summary>
+    <div class="row"><label>Date <input id="date" type="date"></label><label>Minutes <input id="mins" type="number" min="1" max="1440" value="60"></label><button id="add">Add using the type, goal and description above</button></div>
+  </details>
+</section>
+
+<section>
+  <h2>My push goals for 2027</h2>
+  <p class="hint">Keep it to three. Work is push only if it moves one of these.</p>
+  <div id="goals"></div>
+</section>
+
+<section><h2>Last 7 days</h2><div id="chart"></div><p class="hint">Purple is push, gray is pull. The number is that day's push share.</p></section>
+
+<section><h2>Log</h2><ul id="log"></ul>
+  <div class="row"><button id="export">Export backup</button><label class="btn">Import backup<input id="import" type="file" accept=".json" hidden></label><button id="csv">Export CSV</button></div>
+  <p class="hint">Your data stays in this browser. It is not uploaded to GitHub. Export a backup now and then.</p>
+</section>
+</main>
+<script src="app.js"></script>
+</body></html>
